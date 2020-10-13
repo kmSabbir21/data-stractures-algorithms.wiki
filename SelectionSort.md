@@ -1,0 +1,1 @@
+we can sorted data firstly by selection sort 
